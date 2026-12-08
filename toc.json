@@ -385,6 +385,11 @@
         "title": "Emperor's Children",
             "link": "pages/gallery/Loyalists/Emperors_Children.html",
             "icon": "https://i.imgur.com/YIiKSA9.png"
+          },
+      {
+        "title": "Thousand Sons",
+            "link": "pages/gallery/Loyalists/Thousand_Sons.html",
+            "icon": "https://i.imgur.com/MZbEHok.png"
           }
     ]
   },
