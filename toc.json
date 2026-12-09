@@ -403,17 +403,17 @@
       },
       {
         "title": "Red Scorpions",
-            "link": "pages/gallery/Unknown/RS.html",
+            "link": "pages/gallery/Unknown/Red_Scorpions.html",
             "icon": "https://i.ibb.co/Cpbjrgjw/Red-Scorpions.png"
       },
       {
         "title": "Carcharodons",
-            "link": "pages/gallery/Unknown/CR.html",
+            "link": "pages/gallery/Unknown/Carcharodons.html",
             "icon": "https://i.ibb.co/N0xvH8Q/Carcharodons.png"
       },
       {
         "title": "Blood Ravens",
-        "link": "pages/gallery/Unknown/BR.html",
+        "link": "pages/gallery/Unknown/Blood_Ravens.html",
         "icon": "https://i.ibb.co/KHKGkm8/Blood-Ravens.png"
       },
       {
@@ -423,47 +423,47 @@
       },
       {
         "title": "Soul Drinkers",
-            "link": "pages/gallery/Unknown/SD.html",
+            "link": "pages/gallery/Unknown/Soul_Drinkers.html",
             "icon": "https://i.ibb.co/99fHxrjb/Soul-Drinkers.png"
       },
       {
         "title": "White Templars",
-            "link": "pages/gallery/Unknown/WT.html",
+            "link": "pages/gallery/Unknown/White_Templars.html",
             "icon": "https://i.ibb.co/xqLMvdnf/White-Templars.png"
       },
       {
         "title": "Metamarines",
-            "link": "pages/gallery/Unknown/MTM.html",
+            "link": "pages/gallery/Unknown/Metamarines.html",
             "icon": "https://i.ibb.co/hJbwQhwv/Metamarines.png"
       },
       {
         "title": "Marines Exemplar",
-            "link": "pages/gallery/Unknown/MEX.html",
+            "link": "pages/gallery/Unknown/Marines_Exemplar.html",
             "icon": "https://i.ibb.co/Gv7jd9rL/Marines-Exemplar.png"
       },
       {
         "title": "Omega Marines",
-            "link": "pages/gallery/Unknown/OM.html",
+            "link": "pages/gallery/Unknown/Omega_Marines.html",
             "icon": "https://i.ibb.co/twskzbYg/Omega-Marines.png"
       },
       {
         "title": "Emperor's Shadows",
-            "link": "pages/gallery/Unknown/ES.html",
+            "link": "pages/gallery/Unknown/Emperors_Shadows.html",
             "icon": "https://i.ibb.co/27TpSnQg/Emperor-s-Shadows.png"
       },
       {
         "title": "Celebrants",
-            "link": "pages/gallery/Unknown/CLS.html",
+            "link": "pages/gallery/Unknown/Celebrants.html",
             "icon": "https://i.ibb.co/LXDF6ffF/Celebrants-UF.png"
       },
       {
         "title": "Emperor's Hawks",
-            "link": "pages/gallery/Unknown/EHS.html",
+            "link": "pages/gallery/Unknown/Emperors_Hawks.html",
             "icon": "https://i.ibb.co/mVH3fTQT/Emperor-s-Hawks.png"
       },
       {
         "title": "Liberators",
-            "link": "pages/gallery/Unknown/LIB.html",
+            "link": "pages/gallery/Unknown/Liberators.html",
             "icon": "https://i.ibb.co/wF7MYP0W/Liberators.png"
       },
       {
@@ -473,22 +473,22 @@
       },
       {
         "title": "Auric Patricians",
-            "link": "pages/gallery/Unknown/APS.html",
+            "link": "pages/gallery/Unknown/Auric_Patricians.html",
             "icon": "https://i.ibb.co/QLgJhzV/Auric-Patricians.png"
       },
             {
         "title": "Storm Wardens",
-            "link": "pages/gallery/Unknown/SWS.html",
+            "link": "pages/gallery/Unknown/Storm_Wardens.html",
             "icon": "https://i.ibb.co/d0VRXScF/Storm-Wardens.png"
       },
                   {
         "title": "Legion of the Damned",
-            "link": "pages/gallery/Unknown/LOTD.html",
+            "link": "pages/gallery/Unknown/Legion_of_the_Damned.html",
             "icon": "https://i.ibb.co/0R4NXqkF/Legion-of-the-Damned.png"
       },
                   {
         "title": "Fire Lords",
-            "link": "pages/gallery/Unknown/FLS.html",
+            "link": "pages/gallery/Unknown/Fire_Lords.html",
             "icon": "https://i.ibb.co/hJvzXbLH/Fire-Lords.png"
       }                                                                              
     ]
